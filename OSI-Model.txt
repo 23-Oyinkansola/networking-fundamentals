@@ -1,0 +1,53 @@
+OSI Model Layers with Real-World Examples
+
+The OSI(Open systems Interconnections) model is a conceptual framework that standardizes the functions of a network into seven layers.It helps us to understand how data moves through a network by breaking down complex network communications into manageable parts.
+	The OSI model is not about specific technologies but rather how they fit into the network stack. Any networking technology can be mapped to these generic layers - it's a conceptual framework for understanding how networks work.
+
+ The 7 Layers of the OSI Model
+Layer 1: Physical Layer
+	It manages the physical components of the network(e.g cables,signals,radio frequencies)-the hardware that send and receive data.
+Real-word examples:The Ethernet cable plugged into the laptop or the WiFi signal the phone conect to at home.
+
+Layer 2: Data Link Layer
+	It creates a relaible link between two directly connected devices.It adds local addresses (MAC addresses)and organizes or creates data into frames.This layer has two sublayers:
+
+(a)LLC (Logical Link Control): Translates between the network layer and data link layer.
+
+(b)MAC (Media Access Control): Adds headers/trailers to create frames and handles error correction.
+
+Real-world example: A network switch in your office that connects all computers in the same room. It uses MAC addresses to make sure data goes to the right device.
+
+Layer 3: Network Layer
+	It breaks data into segments/packets and adds logical addresses (IP addresses). Routes data across different networks to reach its destination.
+
+Real-world example: Your home router connecting your laptop to the internet. It takes data from your device and sends it out to the wider internet using IP addresses.
+
+Layer 4: Transport Layer
+	It takes data from upper layers and breaks it into manageable chunks (segments for TCP, datagrams for UDP). Adds port numbers to track different applications. Ensures reliable delivery or fast delivery depending on the protocol.
+
+Real-world example: When you stream Netflix, this layer breaks the video into chunks and makes sure they arrive in order. If a chunk is missing, it requests it again.
+
+Layer 5: Session Layer
+	It creates, manages, and terminates sessions between applications on different devices. Keeps track of ongoing conversations.
+
+Real-world example: When you log into your online banking, this layer keeps your session active until you log out. It tracks that you're the same person throughout your visit.
+
+Layer 6: Presentation Layer
+	It translates data between the application layer and the network. Handles data formatting, encryption, and compression so that different systems can understand each other.
+
+Real-world example: When you visit a secure website (https://), this layer encrypts your data. Also when you send a photo on WhatsApp, it formats the image so the receiver can see it properly.
+
+Layer 7: Application Layer
+	It provides network services directly to applications. This is where applications access the network, but it's not the application itself - it's how the application uses network services.
+
+Real-world example: Your Chrome browser requesting a webpage, your Gmail app sending an email, or YouTube app streaming a video. This is where you directly interact with network services.
+
+*Note:Memory Trick to remember the seven layer
+Please Do Not Throw Sausage Pizza Away
+.Physical
+.Data link
+.Network
+.Transport
+.Session
+.Presentation
+.Application

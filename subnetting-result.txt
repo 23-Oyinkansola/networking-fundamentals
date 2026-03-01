@@ -1,0 +1,31 @@
+Subnetting Calculation Results
+IP Range Used: 197.168.1.0/24
+Number of Subnets Created: 4
+Subnet Mask: 255.255.255.192 (/26)
+
+Subnet Details:
+Subnet 1:
+Network Address: 197.168.1.0
+Usable Host Range: 197.168.1.1 - 197.168.1.62
+Broadcast Address: 197.168.1.63
+Number of Usable hosts:62
+
+Subnet 2:
+Network Address: 197.168.1.64
+Usable Host Range: 197.168.1.65 - 197.168.1.126
+Broadcast Address: 197.168.1.127
+Number of Usable hosts:62
+
+Subnet 3:
+Network Address: 197.168.1.128
+Usable Host Range: 197.168.1.129 - 197.168.1.190
+Broadcast Address: 197.168.1.191
+Number of Usable hosts:62
+
+Subnet 4:
+Network Address: 197.168.1.192
+Usable Host Range: 197.168.1.193 - 197.168.1.254
+Broadcast Address: 197.168.1.255
+Number of Usable hosts:62
+
+Calculator Used:www.calculator.net

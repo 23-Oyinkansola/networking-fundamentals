@@ -1,0 +1,23 @@
+Real-World Scenario:Loading a Web Page
+
+When you type https://www.google.com in your browser and press Enter, here's what happens across the TCP/IP layers:
+
+Application Layer (Layer 5 in TCP/IP):
+	This is where the HTTPS operates.The browser sends an HTTP GET request asking for the webpage content.if HTTPS is used,the TLS(Transport Layer security)encrypts the data first for security.Goggle's server receives the request,process it,and send back an HTTP response containing the HTML,CSS,javascript,and images that make up  the webpage.
+
+Real-world example:The browser receives the HTML from Goggle and renders it into the visual page you see on screen.
+
+Transport Layer (Layer 4 in TCP/IP):
+	The  TCP (Transmission Control Protocol)manage reliable communiation.It breaks your HTTP request into smaller chunks called segment,number them,and ensure they all arrive correctly.TCP establishes a reliable connection before any data is sent.if any segment is lost,TCP requests retransmission.
+
+Real-world example:TCP ensures every piece of the Google hoomepage arrives at the browser without missing or corrupted data.
+
+Internet Layer (Layer 3 in TCP/IP):
+	The IP(Internet protocol) takes over.The device craetes an IP packet containing the IP address(source)and Goggle's IP address(destination).To find the Google's IP address,the device first send a DNS(Domain Name System) query,which translate www.google.com into an IP address like 142.250.190.68.Routers at this layer use the IP address to forwards packets across networks towards the destination.
+
+Real-world example:The routers reads the destinations IP and forwards the request hop-by-hop across the internet towards Goggle's servers.
+
+Network Access Layer (Layers 1 & 2 in TCP/IP):
+	This is the physical foundation.The devices uses its NIC(Network Interface Card) to send data as electrical signals,light pulses,or radiowaves(Wi-Fi)over a physical medium.The MAC address of the device and the router is used here to identify machines on the local network.The Ethernet or Wi-Fi protocol governs how data frames are transmitted at this level.
+
+Real-world example:The laptop's Wi-Fi card converts data into radio siignals sent to the router
